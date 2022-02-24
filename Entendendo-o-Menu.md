@@ -29,15 +29,15 @@ Chama o `ServiceODBC.deleteAllTables` para Apagar todos os dados do Banco de dad
 
 ### SERVICE DADOS
 
-arregareMigrar
+Método carregareMigrar
 
-migracaoCliente
+Método migracaoCliente
       
-criarTabelasDB
+Método criarTabelasDB
         
-dropAllTables
+Método dropAllTables
       
-sumarizarDB
+Método sumarizarDB
                     
 
 
@@ -57,7 +57,7 @@ Método createTable
 
 Método insert
 
-escrever
+Método escrever
 
 
 
@@ -91,7 +91,6 @@ ServicoTransacao
 ### SERVICE TRANSAÇÃO LOCAL 
 
 Método ler
-
 
 
 ### SERVICE TRANSACAO REMOTO
