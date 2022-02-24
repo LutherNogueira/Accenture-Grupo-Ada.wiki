@@ -25,80 +25,92 @@ Traz a qauntidade de registros das tabelas do banco de dados
 
 ### SERVICE CLIENTE
 
-* Método `ler`:
+**Método `ler`**
 
 Método asbtrato
 
-* Método `escrever`
+**Método `escrever`**
 
 Método asbtrato
 
 ### SERVICE CLIENTE LOCAL
 
-* Método `ler`
+**Método `ler`**
 
 Realiza a leitura do arquivo compilado de clientes. Cria uma instância de cliente para cada linha de dados e acumula os clientes instanciados no YIELD
 
 ### SERVICE CLIENTE REMOTO
 
-* Método `createTable`
+**Método `createTable`**
 
 Cria a tabela de clientes
 
-* Método `insert`
+**Método `insert`**
 
 Insere os dados na tabela de clientes
 
-* Método `escrever`
+**Método `escrever`**
 
 Percorre o YIELD e passa por parâmetro a instância de cliente para o método de insert 
 
 ### SERVIÇO ODBC
 
-* Método `openConnection`
+**Método `openConnection`**
 
 Abra a conexão com o banco de dados e retorna uma conexão
 
-* Método `deleteAllTables`
+**Método `deleteAllTables`**
 
 Apaga todos os registros do banco de dados
 
-* Método `testConnection`
+**Método `testConnection`**
 
 Teste se a conexão com o banco de dados foi estabelecida e escreve uma mensagem na tela
 
-* Método `checkIfTableExists`
+**Método `checkIfTableExists`**
 
 Método que recebe uma nome de tabela como  parâmetro e checa se ela existe no schema no banco de dados. Retorna verdadeiro quando a tabela existe e falso caso não exista.
 
 ### SERVICE PANDAS
 
-* Método `lerPandas`
+**Método `lerPandas`**
 
 Método recursivo de ler e  juntar arquivos do tipo csv.
 
-* Método `readDataTransacao`
+**Método `readDataTransacao`**
 
 Método que fornece ao lerPandas o nome parcial do arquivo de transacao (in e out), o indice, e uma tabela base para iniciar a leitura (ou None)
 
-* Método `readDataCliente`
+**Método `readDataCliente`**
 
 Método que fornece ao lerPandas o nome parcial do arquivo de clientes, o indice, e uma tabela base para iniciar a leitura (ou None)
 
 ### SERVICO TRANSAÇÃO
 
-* Método `ler`
+**Método `ler`**
+
+Método abstrato
+
+**Método `escrever`**
+
+Método abstrato
 
 ### SERVICE TRANSAÇÃO LOCAL
 
-* Método ler
+**Método `ler`**
 
 Realiza a leitura do arquivo compilado de transações. Cria uma instância de transacao para cada linha de dados e acumula as transações instanciadas no YIELD
 
 ### SERVICE TRANSACAO REMOTO
 
-* Método createTable
+**Método `createTable`**
 
-* Método insert
+Cria a tabela de transação
 
-* Método escrever
+**Método `insert`**
+
+Insere os dados na tabela de transação
+
+**Método `escrever`**
+
+Percorre o YIELD e passa por parâmetro a instância de transação para o método de insert 
