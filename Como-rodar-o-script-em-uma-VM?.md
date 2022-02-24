@@ -110,6 +110,10 @@ Agora que as configurações de ambiente já estão OK e os CSVs já estão impo
 
 `python3 src/core/__main__.py`
 
+Depois de rodado o programa todos os csv podem ser excluidos, basta rodar o comando:
+
+`cd files`
+`rm *.csv`
  
 
 
