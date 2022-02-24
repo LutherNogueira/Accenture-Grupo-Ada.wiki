@@ -95,9 +95,6 @@ Pra conectar o banco de dados precisamos antes informar ao software nossas crede
 **OBS**: Se sua senha tiver caracteres especiais como $, " ou ' será necessário colocar \ antes delas. Se não o ubuntu pode entender esse caracteres como comando e não como string.
 E não pode haver espaço entre o nome da variável, o símbolo de = e o valor da variável
 ## Rodando o projeto
-Agora pra rodar o projeto basta executar o comando:
-
-`python3 src/core/__main__.py`
 
 O projeto trata de migração de dados do CSV pro banco de dados. Então precisamos prover pra nossa aplicação os CSVs que deverão ser lidos. Para tanto dê `exit` no terminal e encontre o caminho na sua máquina local para seus CSVs. Então execute o comando: (no meu caso os CSVs então em (./Desktop/migracao/files/)
 
@@ -108,6 +105,10 @@ O projeto trata de migração de dados do CSV pro banco de dados. Então precisa
 * O segundo caminho é dentro da máquina virtual. É onde o software espera receber os CSVs
 
 O comando scp faz a cópia de arquivos entre máquinas remotas usando o procolo SSH.
+
+Agora que as configurações de ambiente já estão OK e os CSVs já estão importados a plicação está pronta para ser executada.Pra rodar o projeto basta entrar novamente na máquina virtual e executar o comando:
+
+`python3 src/core/__main__.py`
 
  
 
