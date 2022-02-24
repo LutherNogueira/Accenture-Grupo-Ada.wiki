@@ -91,6 +91,7 @@ Pra conectar o banco de dados precisamos antes informar ao software nossas crede
 * `export DATABASE=""` 
 * `export DBUSERNAME=""` 
 * `export PASSWORD=""` 
+
 **OBS**: Se sua senha tiver caracteres especiais como $, " ou ' será necessário colocar \ antes delas. Se não o ubuntu pode entender esse caracteres como comando e não como string.
 E não pode haver espaço entre o nome da variável, o símbolo de = e o valor da variável
 ## Rodando o projeto
