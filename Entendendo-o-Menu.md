@@ -1,4 +1,4 @@
-## APRENDENDO A ULTILIZAR O NOSSO SISTEMA
+## APRENDENDO A UTILIZAR O NOSSO SISTEMA
 
 **1 - Testar conexão com banco de dados**
 
