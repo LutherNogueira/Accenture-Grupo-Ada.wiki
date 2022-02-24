@@ -81,7 +81,7 @@ O pip sempre deve estar atualizado, por isso vamos atualiza-lo:
 
 Vamos agora entrar no projeto que clonamos e instalar as dependências:
 
-`cd Accenture-Grupo-Ada`
+`cd Accenture-Grupo-Ada/`
 
 `pip install -r requirements.txt`
 
@@ -92,9 +92,10 @@ Pra conectar o banco de dados precisamos antes informar ao software nossas crede
 * `export DBUSERNAME= ""` 
 * `export PASSWORD= ""` 
 
+## Rodando o projeto
 Agora pra rodar o projeto basta executar o comando:
 
-`python3 __main__.py`
+`python3 src/core/__main__.py`
 
 
 
