@@ -85,7 +85,7 @@ Vamos agora entrar no projeto que clonamos e instalar as dependências:
 
 `pip install -r requirements.txt`
 
-Pra conectar o banco de dados precisamos antes informar ao software nossas credenciais. Para isso vamos adicionar algumas variáveis de ambiente: (Coloque entre as aspas suas credenciais)
+Pra conectar o banco de dados precisamos antes informar ao software nossas credenciais. Para isso vamos adicionar algumas variáveis de ambiente(válidas somente durante a sessão): (Coloque entre as aspas suas credenciais)
 
 * `export SERVER=""` 
 * `export DATABASE=""` 
