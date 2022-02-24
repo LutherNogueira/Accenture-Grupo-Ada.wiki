@@ -24,7 +24,7 @@ Chama o `ServiceDados.sumarizarDB` para  Sumarizar dados salvos no Banco de dado
 
 Chama o `ServiceODBC.deleteAllTables` para Apagar todos os dados do Banco de dados
 
-7 - Imprimir na tela modelo de importação
+**7 - Imprimir na tela modelo de importação**
 
 Mostra na tela o modelo dos requisitos de Importação dos arquivos de dados
 
