@@ -87,16 +87,28 @@ Vamos agora entrar no projeto que clonamos e instalar as dependências:
 
 Pra conectar o banco de dados precisamos antes informar ao software nossas credenciais. Para isso vamos adicionar algumas variáveis de ambiente: (Coloque entre as aspas suas credenciais)
 
-* `export SERVER = ""` 
-* `export DATABASE= ""` 
-* `export DBUSERNAME= ""` 
-* `export PASSWORD= ""` 
-
+* `export SERVER=""` 
+* `export DATABASE=""` 
+* `export DBUSERNAME=""` 
+* `export PASSWORD=""` 
+**OBS**: Se sua senha tiver caracteres especiais como $, " ou ' será necessário colocar \ antes delas. Se não o ubuntu pode entender esse caracteres como comando e não como string.
+E não pode haver espaço entre o nome da variável, o símbolo de = e o valor da variável
 ## Rodando o projeto
 Agora pra rodar o projeto basta executar o comando:
 
 `python3 src/core/__main__.py`
 
+O projeto trata de migração de dados do CSV pro banco de dados. Então precisamos prover pra nossa aplicação os CSVs que deverão ser lidos. Para tanto dê `exit` no terminal e encontre o caminho na sua máquina local para seus CSVs. Então execute o comando: (no meu caso os CSVs então em (./Desktop/migracao/files/)
+
+`scp ./Desktop/migracao/files/*  user_name@public_IPAddress:~/Accenture-Grupo-Ada/files`
+* UserName: Nome de usuário criado na Máquina Virtual
+* public_IPAddress: Ip público da máquina virtual
+* O primeiro caminho é o caminho na sua máquina, na pasta que os arquivos estão. O * vai copiar todos os arquivo que estiverem na pasta
+* O segundo caminho é dentro da máquina virtual. É onde o software espera receber os CSVs
+
+O comando scp faz a cópia de arquivos entre máquinas remotas usando o procolo SSH.
+
+ 
 
 
 
